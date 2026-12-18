@@ -9,7 +9,9 @@
     "author": "Marcus Aurelius",
     "source": "Meditations, Book VII (George Long translation, 1862)",
     "music": "Lasting Hope",
-    "status": "ready"
+    "status": "scheduled",
+    "post_id": "6b1da817669944ad5ff31c84",
+    "dueAt": "2026-12-13T18:07:00.000Z"
   },
   {
     "id": "v2",
@@ -21,7 +23,9 @@
     "author": "Seneca",
     "source": "Letters to Lucilius, Letter 13 (Richard Gummere translation, 1917)",
     "music": "Floating Cities",
-    "status": "ready"
+    "status": "scheduled",
+    "post_id": "6b1da8196424bceeb236b9e9",
+    "dueAt": "2026-12-14T18:07:00.000Z"
   },
   {
     "id": "v3",
@@ -33,6 +37,68 @@
     "author": "Ralph Waldo Emerson",
     "source": "Self-Reliance (1841)",
     "music": "Meditation Impromptu 02",
-    "status": "ready"
+    "status": "scheduled",
+    "post_id": "6b1da81a669944ad5ff31c8c",
+    "dueAt": "2026-12-15T18:07:00.000Z"
+  },
+  {
+    "id": "v4",
+    "file": "videos/marcus_aurelius_obstacle_way.mp4",
+    "title": "THE OBSTACLE WAS YOUR WAY FORWARD | MARCUS AURELIUS",
+    "quote": "The impediment to action advances action. What stands in the way becomes the way.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, Book V (George Long translation, 1862)",
+    "music": "Dreams Become Real",
+    "post_id": "6b255c80a836adf36fa80c7b",
+    "dueAt": "2026-12-18T18:07:00.000Z",
+    "duration": 15.03,
+    "raw_url": "https://raw.githubusercontent.com/timanovsergey9-crypto/words-that-move-shorts/main/videos/marcus_aurelius_obstacle_way.mp4",
+    "description": "One day you'll realize the obstacle was your way forward.\n\n“The impediment to action advances action. What stands in the way becomes the way.”\n— Marcus Aurelius, Meditations, Book V (George Long translation, 1862)\n\n👉 Subscribe to @WordsThatMoveDaily for a new wisdom Short every day.\nLike, share, and comment which quote moves you most.\n\nMusic: “Dreams Become Real” by Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/\n\n#shorts #motivation #quotes #inspiration #mindset #wisdom #selfimprovement #success #motivationalquotes #dailymotivation #stoicism #discipline #philosophy #growthmindset #lifelessons",
+    "status": "scheduled"
+  },
+  {
+    "id": "v5",
+    "file": "videos/lao_tzu_thousand_miles.mp4",
+    "title": "A THOUSAND MILES START WITH ONE STEP | LAO TZU",
+    "quote": "The journey of a thousand miles begins beneath one's feet.",
+    "author": "Lao Tzu",
+    "source": "Tao Te Ching, Chapter 64",
+    "music": "Healing",
+    "post_id": "6b255c85a836adf36fa80ee4",
+    "dueAt": "2026-12-19T18:07:00.000Z",
+    "duration": 15.03,
+    "raw_url": "https://raw.githubusercontent.com/timanovsergey9-crypto/words-that-move-shorts/main/videos/lao_tzu_thousand_miles.mp4",
+    "description": "One day you'll realize a thousand miles start with one step.\n\n“The journey of a thousand miles begins beneath one's feet.”\n— Lao Tzu, Tao Te Ching, Chapter 64\n\n👉 Subscribe to @WordsThatMoveDaily for a new wisdom Short every day.\nLike, share, and comment which quote moves you most.\n\nMusic: “Healing” by Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/\n\n#shorts #motivation #quotes #inspiration #mindset #wisdom #selfimprovement #success #motivationalquotes #dailymotivation #stoicism #discipline #philosophy #growthmindset #lifelessons",
+    "status": "scheduled"
+  },
+  {
+    "id": "v6",
+    "file": "videos/epictetus_up_to_us.mp4",
+    "title": "YOU CONTROL MORE THAN YOU THINK | EPICTETUS",
+    "quote": "Some things are up to us, and some things are not.",
+    "author": "Epictetus",
+    "source": "Enchiridion, 1",
+    "music": "Clean Soul",
+    "post_id": "6b255c88a03edf1240c53daa",
+    "dueAt": "2026-12-20T18:07:00.000Z",
+    "duration": 15.87,
+    "raw_url": "https://raw.githubusercontent.com/timanovsergey9-crypto/words-that-move-shorts/main/videos/epictetus_up_to_us.mp4",
+    "description": "One day you'll realize you control more than you think.\n\n“Some things are up to us, and some things are not.”\n— Epictetus, Enchiridion, 1\n\n👉 Subscribe to @WordsThatMoveDaily for a new wisdom Short every day.\nLike, share, and comment which quote moves you most.\n\nMusic: “Clean Soul” by Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/\n\n#shorts #motivation #quotes #inspiration #mindset #wisdom #selfimprovement #success #motivationalquotes #dailymotivation #stoicism #discipline #philosophy #growthmindset #lifelessons",
+    "status": "scheduled"
+  },
+  {
+    "id": "v7",
+    "file": "videos/socrates_unexamined_life.mp4",
+    "title": "THE UNEXAMINED LIFE IS NOT WORTH LIVING | SOCRATES",
+    "quote": "The unexamined life is not worth living.",
+    "author": "Socrates",
+    "source": "Plato, Apology (Benjamin Jowett translation, 1871)",
+    "music": "Night Vigil",
+    "post_id": "6b255c8ab0080467bdb65216",
+    "dueAt": "2026-12-21T18:07:00.000Z",
+    "duration": 15.77,
+    "raw_url": "https://raw.githubusercontent.com/timanovsergey9-crypto/words-that-move-shorts/main/videos/socrates_unexamined_life.mp4",
+    "description": "One day you'll realize an unexamined life slips away.\n\n“The unexamined life is not worth living.”\n— Socrates, Plato, Apology (Benjamin Jowett translation, 1871)\n\n👉 Subscribe to @WordsThatMoveDaily for a new wisdom Short every day.\nLike, share, and comment which quote moves you most.\n\nMusic: “Night Vigil” by Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License — http://creativecommons.org/licenses/by/4.0/\n\n#shorts #motivation #quotes #inspiration #mindset #wisdom #selfimprovement #success #motivationalquotes #dailymotivation #stoicism #discipline #philosophy #growthmindset #lifelessons",
+    "status": "scheduled"
   }
 ]
